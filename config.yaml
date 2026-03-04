@@ -1,0 +1,13 @@
+# OpenAPI Generator config for TypeScript Node.js SDK (UniBee API)
+# Used by: ./generate.sh, ./bootstrap.sh
+# Same spec source as unibee-ruby-client: https://api.unibee.top
+
+npmName: unibee
+npmVersion: 1.0.0
+snapshot: false
+modelPropertyNaming: camelCase
+paramNaming: camelCase
+sortParamsByRequiredFlag: true
+sortModelPropertiesByRequiredFlag: true
+hideGenerationTimestamp: true
+licenseName: MIT

@@ -1,0 +1,82 @@
+export * from './adminMemberApi';
+import { AdminMemberApi } from './adminMemberApi';
+export * from './adminRoleApi';
+import { AdminRoleApi } from './adminRoleApi';
+export * from './batchDiscountApi';
+import { BatchDiscountApi } from './batchDiscountApi';
+export * from './checkoutSetupApi';
+import { CheckoutSetupApi } from './checkoutSetupApi';
+export * from './creditApi';
+import { CreditApi } from './creditApi';
+export * from './discountApi';
+import { DiscountApi } from './discountApi';
+export * from './emailApi';
+import { EmailApi } from './emailApi';
+export * from './emailTemplateApi';
+import { EmailTemplateApi } from './emailTemplateApi';
+export * from './gatewayApi';
+import { GatewayApi } from './gatewayApi';
+export * from './integrationsApi';
+import { IntegrationsApi } from './integrationsApi';
+export * from './invoiceApi';
+import { InvoiceApi } from './invoiceApi';
+export * from './invoiceImportApi';
+import { InvoiceImportApi } from './invoiceImportApi';
+export * from './memberAuthenticationApi';
+import { MemberAuthenticationApi } from './memberAuthenticationApi';
+export * from './merchantApi';
+import { MerchantApi } from './merchantApi';
+export * from './metricApi';
+import { MetricApi } from './metricApi';
+export * from './metricEventApi';
+import { MetricEventApi } from './metricEventApi';
+export * from './metricLimitQuotaApi';
+import { MetricLimitQuotaApi } from './metricLimitQuotaApi';
+export * from './paymentApi';
+import { PaymentApi } from './paymentApi';
+export * from './planApi';
+import { PlanApi } from './planApi';
+export * from './productApi';
+import { ProductApi } from './productApi';
+export * from './promoCreditApi';
+import { PromoCreditApi } from './promoCreditApi';
+export * from './searchApi';
+import { SearchApi } from './searchApi';
+export * from './sessionApi';
+import { SessionApi } from './sessionApi';
+export * from './subscriptionApi';
+import { SubscriptionApi } from './subscriptionApi';
+export * from './subscriptionConfigApi';
+import { SubscriptionConfigApi } from './subscriptionConfigApi';
+export * from './subscriptionImportApi';
+import { SubscriptionImportApi } from './subscriptionImportApi';
+export * from './subscriptionNoteApi';
+import { SubscriptionNoteApi } from './subscriptionNoteApi';
+export * from './subscriptionPaymentApi';
+import { SubscriptionPaymentApi } from './subscriptionPaymentApi';
+export * from './subscriptionTimelineApi';
+import { SubscriptionTimelineApi } from './subscriptionTimelineApi';
+export * from './subscriptionUpdateApi';
+import { SubscriptionUpdateApi } from './subscriptionUpdateApi';
+export * from './userApi';
+import { UserApi } from './userApi';
+export * from './userDiscountApi';
+import { UserDiscountApi } from './userDiscountApi';
+export * from './userMetricApi';
+import { UserMetricApi } from './userMetricApi';
+export * from './vatGatewayApi';
+import { VatGatewayApi } from './vatGatewayApi';
+export * from './webhookApi';
+import { WebhookApi } from './webhookApi';
+import * as http from 'http';
+
+export class HttpError extends Error {
+    constructor (public response: http.IncomingMessage, public body: any, public statusCode?: number) {
+        super('HTTP request failed');
+        this.name = 'HttpError';
+    }
+}
+
+export { RequestFile } from '../model/models';
+
+export const APIS = [AdminMemberApi, AdminRoleApi, BatchDiscountApi, CheckoutSetupApi, CreditApi, DiscountApi, EmailApi, EmailTemplateApi, GatewayApi, IntegrationsApi, InvoiceApi, InvoiceImportApi, MemberAuthenticationApi, MerchantApi, MetricApi, MetricEventApi, MetricLimitQuotaApi, PaymentApi, PlanApi, ProductApi, PromoCreditApi, SearchApi, SessionApi, SubscriptionApi, SubscriptionConfigApi, SubscriptionImportApi, SubscriptionNoteApi, SubscriptionPaymentApi, SubscriptionTimelineApi, SubscriptionUpdateApi, UserApi, UserDiscountApi, UserMetricApi, VatGatewayApi, WebhookApi];

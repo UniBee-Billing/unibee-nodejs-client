@@ -1,0 +1,41 @@
+{
+    "name": "unibee",
+    "version": "1.0.0",
+    "description": "Official Node.js/TypeScript SDK for UniBee Billing API — subscriptions, invoices, payments, users, plans",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/UniBee-Billing/unibee-nodejs-client.git"
+    },
+    "main": "dist/api.js",
+    "types": "dist/api.d.ts",
+    "scripts": {
+        "clean": "rm -Rf node_modules/ dist/ *.js",
+        "build": "tsc",
+        "test": "npm run build && node -e \"const u = require('./dist/api'); console.log('SubscriptionApi' in u && 'OK')\"",
+        "example:list-subscriptions": "node examples/list-subscriptions.js",
+        "example:get-invoice": "node examples/get-invoice.js",
+        "example:checkout": "node examples/checkout-setup.js",
+        "example:config": "node examples/configuration.js"
+    },
+    "keywords": ["unibee", "billing", "subscription", "api", "invoice", "payment"],
+    "author": "UniBee-Billing",
+    "license": "MIT",
+    "dependencies": {
+        "bluebird": "^3.5.0",
+        "request": "^2.81.0",
+        "rewire": "^3.0.2"
+    },
+    "engines": {
+        "node": ">=16"
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "devDependencies": {
+        "@types/bluebird": "^3.5.33",
+        "@types/node": "^12",
+        "@types/request": "^2.48.8",
+        "typescript": "^4.0"
+    }
+}
